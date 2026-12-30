@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Office Scenes/Office Title Screen.unity
+    guid: 3c5e94bf3964a2c4da2bce77e959f0a3
+  - enabled: 1
+    path: Assets/Scenes/Office Scenes/Office.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Office Scenes/Computer Screen.unity
+    guid: d9cb47746149e684189b0a619f7a2d2f
+  - enabled: 1
+    path: Assets/Scenes/Pizza Scenes/Pizza Boy Menu.unity
+    guid: 1f6983bbc752ccc4291d5fed93bb86fd
+  - enabled: 1
+    path: Assets/Scenes/Pizza Scenes/Pizza Boy.unity
+    guid: 67c83ede636fd87459411996d32f81df
+  - enabled: 1
+    path: Assets/Scenes/Pizza Scenes/Pizza Win.unity
+    guid: 1c58c35af4261da4399a13134e8274c1
+  - enabled: 1
+    path: Assets/Scenes/Pizza Scenes/Pizza Lose.unity
+    guid: c2246bd9d0558b54b896cbb4f3c92269
+  - enabled: 1
+    path: Assets/Scenes/Stock Scenes/Stock Broker.unity
+    guid: cced48b7d26b9f246a46c87a1d2b4cc3
+  - enabled: 0
+    path: Assets/Scenes/StockGame.unity
+    guid: 93870eeb2e6b9c84794ae85d206a0816
+  - enabled: 1
+    path: Assets/Scenes/Fire Scenes/Fire Title.unity
+    guid: 7eb1a732fbd91de48bc5c7494f592ebb
+  - enabled: 1
+    path: Assets/Scenes/Fire Scenes/Fire Game.unity
+    guid: 592fffb982455554eab0ee5d307eeeb8
+  - enabled: 1
+    path: Assets/Scenes/Fire Scenes/Fire Good ending.unity
+    guid: 93397e5fd0d466d4a9d14d24d556492d
+  - enabled: 1
+    path: Assets/Scenes/Fire Scenes/Fire Bad ending.unity
+    guid: 8821e1b5b4ab9704f867428beedc751f
+  - enabled: 1
+    path: Assets/Scenes/Stock Scenes/StockGame.unity
+    guid: 8397175892477e64ebd64e7f315fe571
+  m_configObjects: {}
